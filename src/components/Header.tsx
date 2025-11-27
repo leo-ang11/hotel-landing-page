@@ -7,10 +7,6 @@ export default function Header() {
                 </div>
                 <div className="auto-r-l flex gap-2">
                     <button className="button-custom text-white font-semibold">Booking</button>
-                    {/* <button
-                    className="button-custom bg-background rounded-[6px] ">
-                        Booking Now
-                    </button> */}
                 </div>
             </div>
         </header>
